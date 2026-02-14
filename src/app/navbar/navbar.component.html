@@ -1,0 +1,49 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand fw-bold text-white" routerLink="/dashboard">Dashboard</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto" *ngIf="user">
+            <li class="nav-item">
+                <a routerLink="/client-form" routerLinkActive="active-link" class="nav-link text-white">
+                    <i class="bi bi-person-lines-fill me-1"></i> Client Form
+                </a>
+            </li>
+            <li class="nav-item">
+                <a routerLink="/search-invoice" routerLinkActive="active-link" class="nav-link text-white">
+                    <i class="bi bi-search me-1"></i>
+                    Search Invoice
+                </a>
+            </li>
+            <li class="nav-item">
+                <a routerLink="/client-list" routerLinkActive="active-link" class="nav-link text-white">
+                    <i class="bi bi-people-fill me-1"></i> Client List
+                </a>
+            </li>
+            <li class="nav-item me-5">
+                <a routerLink="/invoice-list" routerLinkActive="active-link" class="nav-link text-white">
+                    <i class="bi bi-journal-text me-1"></i> Invoice List
+                </a>
+            </li>
+            <li class="nav-item mt-1">
+                <button class="btn btn-danger btn-sm d-flex align-items-center gap-2" (click)="logout()">
+                    <i class="bi bi-box-arrow-right"></i>
+                    Logout
+                </button>
+            </li>
+        </ul>
+        <button *ngIf="!user" class="btn btn-primary btn-sm d-flex align-items-center gap-2 mb-3 mb-lg-0 ms-lg-auto px-3"
+            routerLink="/login-form">
+            <i class="bi bi-person-circle"></i>
+            login
+        </button>
+        <button *ngIf="!user" class="btn btn-warning btn-sm d-flex align-items-center gap-2 ms-lg-2 px-3"
+            routerLink="/signup-form">
+          <i class="bi bi-box-arrow-in-right"></i>
+            sign
+        </button>
+    </div>
+</nav>

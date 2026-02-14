@@ -1,0 +1,69 @@
+<div class="container py-3">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="input-group border rounded-pill overflow-hidden">
+                <input type="number" class="form-control border-0 px-4 py-2" placeholder="Search invoice by number"
+                    [(ngModel)]="searchInvoiceId" (ngModelChange)="onSearchChange($event)" />
+                <button class="btn btn-primary px-4" (click)="searchInvoice()">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="d-flex justify-content-center mt-5" *ngIf="spinner">
+    <div class="spinner-border  text-dark" role="status">
+        <span class="visually-hidden">Loading...</span>
+    </div>
+</div>
+<div class="invoice-card mb-4" *ngFor="let invoice of invoiceData">
+    <div class="invoice-header d-flex justify-content-between align-items-center flex-wrap">
+        <h6 class="invoice-title mb-2 mb-md-0">Invoice #{{ invoice.id }}</h6>
+        <span class="status" [ngClass]="{
+        'paid': invoice.status === 'Paid',
+        'unpaid': invoice.status === 'Unpaid',
+        'overdue': invoice.status === 'Overdue'
+      }">{{ invoice.status }}</span>
+    </div>
+
+    <div class="invoice-details row mb-2">
+        <div class="col-12 col-sm-3"><strong>Date:</strong> {{ invoice.date }}</div>
+        <div class="col-12 col-sm-3"><strong>Due:</strong> {{ invoice.dueDate }}</div>
+    </div>
+
+    <div class="invoice-items table-responsive">
+        <table class="table table-bordered text-center mb-0">
+            <thead class="table-light">
+                <tr>
+                    <th>Category</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of invoice.items">
+                    <td>{{ item.category }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>{{ item.unitPrice.toFixed(2) }}</td>
+                    <td>{{ (item.quantity * item.unitPrice).toFixed(2) }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-end mt-3">
+        <button class="btn btn-sm btn-outline-primary me-2 p-0">
+            <a [routerLink]="['/client/invoice-form/', invoice.id]" class="button-link d-block px-3 py-1">
+                Edit Invoice
+            </a>
+        </button>
+
+
+        <button class="btn btn-sm btn-outline-danger" (click)="deleteInvoice(invoice.id)">
+            Delete Invoice
+        </button>
+    </div>
+</div>

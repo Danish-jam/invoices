@@ -1,0 +1,65 @@
+<div class="form-wrapper mt-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-10 col-lg-7">
+        <div class="card form-card">
+          <div class="form-card-body">
+            <h2 class="mb-4 text-center fw-bold">Add Client Form</h2>
+
+            <form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+              <!-- <div class="mb-3">
+                <label for="id" class="form-label">Id</label>
+                <input type="number" id="id" class="form-control rounded-3" formControlName="id"
+                  placeholder="Enter Your ID">
+              </div> -->
+
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control rounded-3" id="name" formControlName="name"
+                  placeholder="Enter your name">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" formControlName="email"
+                  placeholder="Enter your email" />
+
+                <div *ngIf="userForm.get('email')?.touched && userForm.get('email')?.invalid" class="text-danger mt-1">
+                  <small *ngIf="userForm.get('email')?.errors?.['required']">Email is required.</small>
+                  <small *ngIf="userForm.get('email')?.errors?.['email']">Please enter a valid email address.</small>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control rounded-3" id="phone" formControlName="phone"
+                  placeholder="Enter your phone number">
+
+                <div *ngIf="userForm.get('phone')?.touched && userForm.get('phone')?.invalid" class="text-danger mt-1">
+                  <small *ngIf="userForm.get('phone')?.errors?.['required']">Phone is required.</small>
+                  <small *ngIf="userForm.get('phone')?.errors?.['max']">Maximum allowed is 11.</small>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="address" class="form-label">Address</label>
+                <textarea class="form-control rounded-3" id="address" rows="3" formControlName="address"
+                  placeholder="Enter your address"></textarea>
+
+                <div *ngIf="userForm.get('address')?.touched && userForm.get('address')?.invalid"
+                  class="text-danger mt-1">
+                  <small *ngIf="userForm.get('address')?.errors?.['required']">Address is required.</small>
+                  <small *ngIf="userForm.get('address')?.errors?.['max']">Maximum allowed is 100.</small>
+                </div>
+
+              </div>
+              <div class="text-center mt-3">
+                <button type="submit" class="btn btn-custom px-5 py-2 shadow-sm">
+                  Add Client
+                </button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+  .nav-link:hover {
+    color: #ffc107 !important;
+    /* Yellow hover effect */
+  }
+
+  .active-link {
+    color: #0dcaf0 !important;
+    /* Bootstrap info color */
+    font-weight: bold;
+    border-bottom: 2px solid #0dcaf0;
+  }
+
+  .btn-outline-danger i {
+    font-size: 1rem;
+  }
+
+  .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #fff;
+  }

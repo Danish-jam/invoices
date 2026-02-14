@@ -1,0 +1,27 @@
+.form-wrapper {
+  padding: 60px 0;
+}
+
+.form-card {
+  background: url('https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=800&q=80') no-repeat center center;
+  background-size: cover;
+  border-radius: 1rem;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background-blend-mode: overlay;
+  background-color: rgba(255, 255, 255, 0.9); /* overlay effect */
+}
+
+.form-card-body {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 1rem;
+  padding: 30px;
+}
+
+.item-block {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #e0e0e0;
+}

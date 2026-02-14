@@ -1,0 +1,54 @@
+
+
+  .form-card {
+    background-color: #ffffff;
+    border-radius: 1.2rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  }
+
+  .form-card-body {
+    padding: 3rem;
+    border-radius: 1.2rem;
+  }
+
+  .form-label {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #343a40;
+  }
+
+  .form-control {
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    color: #495057;
+    transition: all 0.3s ease;
+  }
+
+  .form-control::placeholder {
+    color: #adb5bd;
+  }
+
+  .form-control:focus {
+    background-color: #fff;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+  }
+
+  .btn-custom {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 0.6rem 2rem;
+    font-weight: 500;
+    border-radius: 2rem;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn-custom:hover {
+    background-color: #0b5ed7;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    color: #0d6efd;
+  }

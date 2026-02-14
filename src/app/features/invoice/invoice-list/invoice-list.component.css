@@ -1,0 +1,236 @@
+
+/* Container */
+.invoice-container {
+  padding: 1rem;
+  display: grid;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Invoice card */
+.invoice-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-size: 0.875rem;
+}
+
+/* Header */
+.invoice-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.invoice-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Status colors */
+.status.paid {
+  background-color: #d4edda;
+  color: #155724;
+}
+.status.unpaid {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.status.overdue {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Invoice details */
+.invoice-details p {
+  margin: 0.25rem 0;
+}
+
+/* Items section */
+.invoice-items {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(80px, 1fr));
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.8rem;
+}
+
+.item-header {
+  font-weight: 600;
+  background-color: #f9f9f9;
+}
+.confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.confirm-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+.confirm-box .buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.confirm-box button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.confirm-box button:first-child {
+  background-color: #d9534f;
+  color: white;
+}
+
+.confirm-box button:last-child {
+  background-color: #6c757d;
+  color: white;
+}
+.button-link {
+  text-decoration: none;
+}
+.button-link:hover {
+  color: white;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .invoice-card {
+    font-size: 0.8rem;
+    padding: 0.75rem;
+  }
+
+  .invoice-title {
+    font-size: 0.95rem;
+  }
+
+  .item-row {
+    grid-template-columns: repeat(4, minmax(60px, 1fr));
+  }
+}
+
+/* Print-friendly */
+@media print {
+  body {
+    background: none;
+  }
+
+  .invoice-card {
+    page-break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #999;
+  }
+
+  .status {
+    color: black !important;
+    background: none !important;
+    border: 1px solid #333;
+  }
+
+  .invoice-container {
+    max-width: 100%;
+    padding: 0;
+  }
+}
+
+
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.page-item a {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+  cursor: pointer;
+}
+
+.page-item a:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.page-item.active a {
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+}
+
+.page-item.disabled a {
+  color: #ccc;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+.btn-pdf {
+  padding: 3px 10px;          /* Slim height */
+  font-size: 0.75rem;         /* Small font size */
+  line-height: 1;             /* Compact vertical space */
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 20px;        /* Smooth pill shape */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  transition: background-color 0.15s ease-in-out;
+}
+
+.btn-pdf i {
+  font-size: 0.9rem;          /* Slightly smaller icon */
+}
+
+.btn-pdf:hover {
+  background-color: #2e23c8;  /* New hover color */
+  border-color: #2e23c8;      /* Match border to hover color */
+}
+
+
+
+

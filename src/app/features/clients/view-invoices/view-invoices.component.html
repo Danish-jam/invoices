@@ -1,0 +1,64 @@
+<div class="container mb-5">
+  <app-client-info [clientData]="clientData"></app-client-info>
+
+  <h1 class="text-center mb-4">Client Invoices</h1>
+  <div class="invoice-card mb-4" *ngFor="let invoice of clientInvoice">
+    <div class="invoice-header d-flex justify-content-between align-items-center flex-wrap">
+      <h6 class="invoice-title mb-2 mb-md-0">Invoice #{{ invoice.id }}</h6>
+      <span class="status" [ngClass]="{
+          'paid': invoice.status === 'Paid',
+          'unpaid': invoice.status === 'Unpaid',
+          'overdue': invoice.status === 'Overdue'
+        }">{{ invoice.status }}</span>
+    </div>
+
+    <div class="invoice-details row mb-2">
+      <div class="col-12 col-sm-3"><strong>Date:</strong> {{ invoice.date }}</div>
+      <div class="col-12 col-sm-3"><strong>Due:</strong> {{ invoice.dueDate }}</div>
+    </div>
+
+    <div class="invoice-items table-responsive">
+      <table class="table table-bordered text-center mb-0">
+        <thead class="table-light">
+          <tr>
+            <th>Category</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of invoice.items">
+            <td>{{ item.category }}</td>
+            <td>{{ item.quantity }}</td>
+            <td>{{ item.unitPrice }}</td>
+            <td>{{ item.quantity * item.unitPrice }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="container mt-3 mb-5">
+    <nav class="d-flex justify-content-center">
+      <ul class="pagination pagination-sm flex-wrap justify-content-center gap-1 mb-0">
+        <li class="page-item" [ngClass]="{ 'disabled': currentPage === firstPage }">
+          <a class="page-link py-1 px-2" (click)="changePage(firstPage)">«</a>
+        </li>
+        <li class="page-item" [ngClass]="{ 'disabled': currentPage === firstPage }">
+          <a class="page-link py-1 px-2" (click)="prePage()">‹</a>
+        </li>
+        <li class="page-item" *ngFor="let num of numbers" [ngClass]="{ 'active': currentPage === num }">
+          <a class="page-link py-1 px-2" (click)="changePage(num)">{{ num }}</a>
+        </li>
+        <li class="page-item" [ngClass]="{ 'disabled': currentPage === totalPages }">
+          <a class="page-link py-1 px-2" (click)="nextPage()">›</a>
+        </li>
+        <li class="page-item" [ngClass]="{ 'disabled': currentPage === totalPages }">
+          <a class="page-link py-1 px-2" (click)="changePage(lastPage)">»</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</div>

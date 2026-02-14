@@ -1,0 +1,5297 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "name": "Client 1",
+      "email": "client1@example.com",
+      "address": "1 Example Street, City, Country",
+      "phone": "12345678901"
+    },
+    {
+      "id": "2",
+      "name": "Client 2",
+      "email": "client2@example.com",
+      "address": "2 Example Street, City, Country",
+      "phone": "12345678902"
+    },
+    {
+      "id": "3",
+      "name": "Client 3",
+      "email": "client3@example.com",
+      "address": "3 Example Street, City, Country",
+      "phone": "12345678903"
+    },
+    {
+      "id": "4",
+      "name": "Client 4",
+      "email": "client4@example.com",
+      "address": "4 Example Street, City, Country",
+      "phone": "12345678904"
+    },
+    {
+      "id": "5",
+      "name": "Client 5",
+      "email": "client5@example.com",
+      "address": "5 Example Street, City, Country",
+      "phone": "12345678905"
+    },
+    {
+      "id": "6",
+      "name": "Client 6",
+      "email": "client6@example.com",
+      "address": "6 Example Street, City, Country",
+      "phone": "12345678906"
+    },
+    {
+      "id": "7",
+      "name": "Client 7",
+      "email": "client7@example.com",
+      "address": "7 Example Street, City, Country",
+      "phone": "12345678907"
+    },
+    {
+      "id": "8",
+      "name": "Client 8",
+      "email": "client8@example.com",
+      "address": "8 Example Street, City, Country",
+      "phone": "12345678908"
+    },
+    {
+      "id": "9",
+      "name": "Client 9",
+      "email": "client9@example.com",
+      "address": "9 Example Street, City, Country",
+      "phone": "12345678909"
+    },
+    {
+      "id": "10",
+      "name": "Client 10",
+      "email": "client10@example.com",
+      "address": "10 Example Street, City, Country",
+      "phone": "12345678910"
+    },
+    {
+      "id": "11",
+      "name": "Client 11",
+      "email": "client11@example.com",
+      "address": "11 Example Street, City, Country",
+      "phone": "12345678911"
+    },
+    {
+      "id": "12",
+      "name": "Client 12",
+      "email": "client12@example.com",
+      "address": "12 Example Street, City, Country",
+      "phone": "12345678912"
+    },
+    {
+      "id": "13",
+      "name": "Client 13",
+      "email": "client13@example.com",
+      "address": "13 Example Street, City, Country",
+      "phone": "12345678913"
+    },
+    {
+      "id": "14",
+      "name": "Client 14",
+      "email": "client14@example.com",
+      "address": "14 Example Street, City, Country",
+      "phone": "12345678914"
+    },
+    {
+      "id": "15",
+      "name": "Client 15",
+      "email": "client15@example.com",
+      "address": "15 Example Street, City, Country",
+      "phone": "12345678915"
+    },
+    {
+      "id": "16",
+      "name": "Client 16",
+      "email": "client16@example.com",
+      "address": "16 Example Street, City, Country",
+      "phone": "12345678916"
+    },
+    {
+      "id": "17",
+      "name": "Client 17",
+      "email": "client17@example.com",
+      "address": "17 Example Street, City, Country",
+      "phone": "12345678917"
+    },
+    {
+      "id": "18",
+      "name": "Client 18",
+      "email": "client18@example.com",
+      "address": "18 Example Street, City, Country",
+      "phone": "12345678918"
+    },
+    {
+      "id": "19",
+      "name": "Client 19",
+      "email": "client19@example.com",
+      "address": "19 Example Street, City, Country",
+      "phone": "12345678919"
+    },
+    {
+      "id": "20",
+      "name": "Client 20",
+      "email": "client20@example.com",
+      "address": "20 Example Street, City, Country",
+      "phone": "12345678920"
+    },
+    {
+      "id": "21",
+      "name": "Client 21",
+      "email": "client21@example.com",
+      "address": "21 Example Street, City, Country",
+      "phone": "12345678921"
+    },
+    {
+      "id": "22",
+      "name": "Client 22",
+      "email": "client22@example.com",
+      "address": "22 Example Street, City, Country",
+      "phone": "12345678922"
+    },
+    {
+      "id": "23",
+      "name": "Client 23",
+      "email": "client23@example.com",
+      "address": "23 Example Street, City, Country",
+      "phone": "12345678923"
+    },
+    {
+      "id": "24",
+      "name": "Client 24",
+      "email": "client24@example.com",
+      "address": "24 Example Street, City, Country",
+      "phone": "12345678924"
+    },
+    {
+      "id": "25",
+      "name": "Client 25",
+      "email": "client25@example.com",
+      "address": "25 Example Street, City, Country",
+      "phone": "12345678925"
+    },
+    {
+      "id": "26",
+      "name": "Client 26",
+      "email": "client26@example.com",
+      "address": "26 Example Street, City, Country",
+      "phone": "12345678926"
+    },
+    {
+      "id": "27",
+      "name": "Client 27",
+      "email": "client27@example.com",
+      "address": "27 Example Street, City, Country",
+      "phone": "12345678927"
+    },
+    {
+      "id": "28",
+      "name": "Client 28",
+      "email": "client28@example.com",
+      "address": "28 Example Street, City, Country",
+      "phone": "12345678928"
+    },
+    {
+      "id": "29",
+      "name": "Client 29",
+      "email": "client29@example.com",
+      "address": "29 Example Street, City, Country",
+      "phone": "12345678929"
+    },
+    {
+      "id": "30",
+      "name": "Client 30",
+      "email": "client30@example.com",
+      "address": "30 Example Street, City, Country",
+      "phone": "12345678930"
+    },
+    {
+      "id": "31",
+      "name": "Client 31",
+      "email": "client31@example.com",
+      "address": "31 Example Street, City, Country",
+      "phone": "12345678931"
+    },
+    {
+      "id": "32",
+      "name": "Client 32",
+      "email": "client32@example.com",
+      "address": "32 Example Street, City, Country",
+      "phone": "12345678932"
+    },
+    {
+      "id": "33",
+      "name": "Client 33",
+      "email": "client33@example.com",
+      "address": "33 Example Street, City, Country",
+      "phone": "12345678933"
+    },
+    {
+      "id": "34",
+      "name": "Client 34",
+      "email": "client34@example.com",
+      "address": "34 Example Street, City, Country",
+      "phone": "12345678934"
+    },
+    {
+      "id": "35",
+      "name": "Client 35",
+      "email": "client35@example.com",
+      "address": "35 Example Street, City, Country",
+      "phone": "12345678935"
+    },
+    {
+      "id": "36",
+      "name": "Client 36",
+      "email": "client36@example.com",
+      "address": "36 Example Street, City, Country",
+      "phone": "12345678936"
+    },
+    {
+      "id": "37",
+      "name": "Client 37",
+      "email": "client37@example.com",
+      "address": "37 Example Street, City, Country",
+      "phone": "12345678937"
+    },
+    {
+      "id": "38",
+      "name": "Client 38",
+      "email": "client38@example.com",
+      "address": "38 Example Street, City, Country",
+      "phone": "12345678938"
+    },
+    {
+      "id": "39",
+      "name": "Client 39",
+      "email": "client39@example.com",
+      "address": "39 Example Street, City, Country",
+      "phone": "12345678939"
+    },
+    {
+      "id": "40",
+      "name": "Client 40",
+      "email": "client40@example.com",
+      "address": "40 Example Street, City, Country",
+      "phone": "12345678940"
+    },
+    {
+      "id": "41",
+      "name": "Client 41",
+      "email": "client41@example.com",
+      "address": "41 Example Street, City, Country",
+      "phone": "12345678941"
+    },
+    {
+      "id": "42",
+      "name": "Client 42",
+      "email": "client42@example.com",
+      "address": "42 Example Street, City, Country",
+      "phone": "12345678942"
+    },
+    {
+      "id": "43",
+      "name": "Client 43",
+      "email": "client43@example.com",
+      "address": "43 Example Street, City, Country",
+      "phone": "12345678943"
+    },
+    {
+      "id": "44",
+      "name": "Client 44",
+      "email": "client44@example.com",
+      "address": "44 Example Street, City, Country",
+      "phone": "12345678944"
+    },
+    {
+      "id": "45",
+      "name": "Client 45",
+      "email": "client45@example.com",
+      "address": "45 Example Street, City, Country",
+      "phone": "12345678945"
+    },
+    {
+      "id": "46",
+      "name": "Client 46",
+      "email": "client46@example.com",
+      "address": "46 Example Street, City, Country",
+      "phone": "12345678946"
+    },
+    {
+      "id": "47",
+      "name": "Client 47",
+      "email": "client47@example.com",
+      "address": "47 Example Street, City, Country",
+      "phone": "12345678947"
+    },
+    {
+      "id": "48",
+      "name": "Client 48",
+      "email": "client48@example.com",
+      "address": "48 Example Street, City, Country",
+      "phone": "12345678948"
+    },
+    {
+      "id": "49",
+      "name": "Client 49",
+      "email": "client49@example.com",
+      "address": "49 Example Street, City, Country",
+      "phone": "12345678949"
+    },
+    {
+      "id": "50",
+      "name": "Client 50",
+      "email": "client50@example.com",
+      "address": "50 Example Street, City, Country",
+      "phone": "12345678950"
+    },
+    {
+      "id": "51",
+      "name": "Danish",
+      "email": "jamdanish1989@gmail.com",
+      "address": "chak no 135/p",
+      "phone": "03045865559"
+    },
+    {
+      "id": "52",
+      "name": "Waseem ashraf",
+      "email": "waseemcheeda44@gmail.com",
+      "address": "nothig ",
+      "phone": "0302324421"
+    }
+  ],
+  "invoices": [
+    {
+      "date": "2025-08-07",
+      "dueDate": "2025-08-11",
+      "status": "Unpaid",
+      "notes": "Plz pay the bill before due date",
+      "items": [
+        {
+          "category": "Iphone",
+          "quantity": 10,
+          "unitPrice": 100000
+        },
+        {
+          "category": "Sumsung",
+          "quantity": 5,
+          "unitPrice": 222222
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "date": "2025-07-24",
+      "dueDate": "2025-08-23",
+      "status": "Unpaid",
+      "notes": "Auto-generated invoice.",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 378.76
+        },
+        {
+          "category": "Lenevo",
+          "quantity": 5,
+          "unitPrice": 391.3
+        }
+      ],
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "clientId": "1",
+      "date": "2025-05-21",
+      "dueDate": "2025-06-20",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 124.32
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 179.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "6",
+      "clientId": "2",
+      "date": "2025-07-10",
+      "dueDate": "2025-08-09",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 336.82
+        },
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 273.03
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 115.01
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "8",
+      "clientId": "2",
+      "date": "2025-06-21",
+      "dueDate": "2025-07-21",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 302.62
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "9",
+      "clientId": "2",
+      "date": "2025-05-04",
+      "dueDate": "2025-06-03",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 377.44
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 454.59
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 215.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "10",
+      "clientId": "2",
+      "date": "2025-05-28",
+      "dueDate": "2025-06-27",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 394.38
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 131.56
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "11",
+      "clientId": "3",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 268.93
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "12",
+      "clientId": "3",
+      "date": "2025-06-27",
+      "dueDate": "2025-07-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 297.04
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "13",
+      "clientId": "3",
+      "date": "2025-07-18",
+      "dueDate": "2025-08-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 113.86
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 291.54
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 331.69
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "14",
+      "clientId": "3",
+      "date": "2025-06-01",
+      "dueDate": "2025-07-01",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 388.5
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 372.93
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 472.66
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "15",
+      "clientId": "3",
+      "date": "2025-07-09",
+      "dueDate": "2025-08-08",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 474.4
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 461.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "16",
+      "clientId": "4",
+      "date": "2025-07-15",
+      "dueDate": "2025-08-14",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 136.58
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 406.15
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "17",
+      "clientId": "4",
+      "date": "2025-05-19",
+      "dueDate": "2025-06-18",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 495.68
+        },
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 243.82
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 368.79
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "18",
+      "clientId": "4",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 469.8
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 428.01
+        },
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 127.04
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "19",
+      "clientId": "4",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 490.77
+        },
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 422.4
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 218.05
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "20",
+      "clientId": "4",
+      "date": "2025-05-31",
+      "dueDate": "2025-06-30",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 377.22
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 406.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "21",
+      "clientId": "5",
+      "date": "2025-05-10",
+      "dueDate": "2025-06-09",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 426.85
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 273.78
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "22",
+      "clientId": "5",
+      "date": "2025-07-30",
+      "dueDate": "2025-08-29",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 345.63
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "23",
+      "clientId": "5",
+      "date": "2025-06-06",
+      "dueDate": "2025-07-06",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 414.43
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 144.12
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 498.4
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "24",
+      "clientId": "5",
+      "date": "2025-05-12",
+      "dueDate": "2025-06-11",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 361.05
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 442.05
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "25",
+      "clientId": "5",
+      "date": "2025-06-25",
+      "dueDate": "2025-07-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 440.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "26",
+      "clientId": "6",
+      "date": "2025-05-02",
+      "dueDate": "2025-06-01",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 289.81
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "27",
+      "clientId": "6",
+      "date": "2025-05-14",
+      "dueDate": "2025-06-13",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 108.03
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 332.97
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "28",
+      "clientId": "6",
+      "date": "2025-05-29",
+      "dueDate": "2025-06-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 111.69
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "29",
+      "clientId": "6",
+      "date": "2025-05-19",
+      "dueDate": "2025-06-18",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 304.04
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 262.12
+        },
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 297.77
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "30",
+      "clientId": "6",
+      "date": "2025-07-16",
+      "dueDate": "2025-08-15",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 237.44
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "31",
+      "clientId": "7",
+      "date": "2025-07-27",
+      "dueDate": "2025-08-26",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 202.86
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 281.8
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "32",
+      "clientId": "7",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 472.23
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 355.52
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 179.66
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "33",
+      "clientId": "7",
+      "date": "2025-04-30",
+      "dueDate": "2025-05-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 320.84
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 227.64
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "34",
+      "clientId": "7",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 176.55
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 476.74
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "35",
+      "clientId": "7",
+      "date": "2025-04-23",
+      "dueDate": "2025-05-23",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 182.27
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 377.2
+        },
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 460.57
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "36",
+      "clientId": "8",
+      "date": "2025-07-02",
+      "dueDate": "2025-08-01",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 111.76
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 146.4
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "37",
+      "clientId": "8",
+      "date": "2025-05-26",
+      "dueDate": "2025-06-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 347.64
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 378.85
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 461.17
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "38",
+      "clientId": "8",
+      "date": "2025-06-28",
+      "dueDate": "2025-07-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 424.69
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 134.2
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 255.92
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "39",
+      "clientId": "8",
+      "date": "2025-05-03",
+      "dueDate": "2025-06-02",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 446.07
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "40",
+      "clientId": "8",
+      "date": "2025-05-29",
+      "dueDate": "2025-06-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 162.18
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 188.52
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "41",
+      "clientId": "9",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 124.95
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "42",
+      "clientId": "9",
+      "date": "2025-06-25",
+      "dueDate": "2025-07-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 340.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "43",
+      "clientId": "9",
+      "date": "2025-07-02",
+      "dueDate": "2025-08-01",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 276.24
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 172.72
+        },
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 408.36
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "44",
+      "clientId": "9",
+      "date": "2025-06-26",
+      "dueDate": "2025-07-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 409.83
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 191.8
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 131.64
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "45",
+      "clientId": "9",
+      "date": "2025-07-23",
+      "dueDate": "2025-08-22",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 275.37
+        },
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 476.49
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 277.27
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "46",
+      "clientId": "10",
+      "date": "2025-04-23",
+      "dueDate": "2025-05-23",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 142.74
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 331.89
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "47",
+      "clientId": "10",
+      "date": "2025-06-01",
+      "dueDate": "2025-07-01",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 112.78
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 377.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "48",
+      "clientId": "10",
+      "date": "2025-07-06",
+      "dueDate": "2025-08-05",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 282.02
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 279.53
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 326.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "49",
+      "clientId": "10",
+      "date": "2025-06-11",
+      "dueDate": "2025-07-11",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 124.03
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "50",
+      "clientId": "10",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 421.24
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 313.69
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "date": "0434-03-12",
+      "dueDate": "",
+      "status": "Unpaid",
+      "notes": "Noting",
+      "items": [
+        {
+          "category": "Sumsung",
+          "quantity": 3,
+          "unitPrice": 123.11
+        }
+      ],
+      "id": "51"
+    },
+    {
+      "id": "52",
+      "clientId": "11",
+      "date": "2025-06-02",
+      "dueDate": "2025-07-02",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 434.78
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 366.47
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 157.02
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "53",
+      "clientId": "11",
+      "date": "2025-07-06",
+      "dueDate": "2025-08-05",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 447.73
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "54",
+      "clientId": "11",
+      "date": "2025-06-27",
+      "dueDate": "2025-07-27",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 324.83
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 443.95
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 231.24
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "55",
+      "clientId": "11",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 213.28
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 430.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "56",
+      "clientId": "12",
+      "date": "2025-06-24",
+      "dueDate": "2025-07-24",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 384.96
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "57",
+      "clientId": "12",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 476.45
+        },
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 156.84
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 223.63
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "58",
+      "clientId": "12",
+      "date": "2025-07-17",
+      "dueDate": "2025-08-16",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 405.85
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "59",
+      "clientId": "12",
+      "date": "2025-07-08",
+      "dueDate": "2025-08-07",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 198.33
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 227.12
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 214.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "60",
+      "clientId": "12",
+      "date": "2025-07-07",
+      "dueDate": "2025-08-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 158.46
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 193.37
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 207.66
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "61",
+      "clientId": "13",
+      "date": "2025-06-01",
+      "dueDate": "2025-07-01",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 192.51
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 432.59
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 131.91
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "62",
+      "clientId": "13",
+      "date": "2025-06-21",
+      "dueDate": "2025-07-21",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 398.44
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "63",
+      "clientId": "13",
+      "date": "2025-07-08",
+      "dueDate": "2025-08-07",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 486.97
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 229.44
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "64",
+      "clientId": "13",
+      "date": "2025-05-20",
+      "dueDate": "2025-06-19",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 357.32
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 178.76
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "65",
+      "clientId": "13",
+      "date": "2025-05-03",
+      "dueDate": "2025-06-02",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 359.08
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 315.45
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 327.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "66",
+      "clientId": "14",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 252.12
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 306.53
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "67",
+      "clientId": "14",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 252.81
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 226.92
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 269.17
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "68",
+      "clientId": "14",
+      "date": "2025-05-07",
+      "dueDate": "2025-06-06",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 216.47
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 402.92
+        },
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 458.63
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "69",
+      "clientId": "14",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 413.21
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "70",
+      "clientId": "14",
+      "date": "2025-07-29",
+      "dueDate": "2025-08-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 193.78
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 199.6
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "71",
+      "clientId": "15",
+      "date": "2025-04-24",
+      "dueDate": "2025-05-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 154.48
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "72",
+      "clientId": "15",
+      "date": "2025-05-21",
+      "dueDate": "2025-06-20",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 103.2
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 301.42
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "73",
+      "clientId": "15",
+      "date": "2025-04-25",
+      "dueDate": "2025-05-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 432.53
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "74",
+      "clientId": "15",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 207.44
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 340.54
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "75",
+      "clientId": "15",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 150.67
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "76",
+      "clientId": "16",
+      "date": "2025-05-04",
+      "dueDate": "2025-06-03",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 189.15
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 246.52
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "77",
+      "clientId": "16",
+      "date": "2025-05-25",
+      "dueDate": "2025-06-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 490.1
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "78",
+      "clientId": "16",
+      "date": "2025-07-27",
+      "dueDate": "2025-08-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 280.27
+        },
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 411.2
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 379.57
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "79",
+      "clientId": "16",
+      "date": "2025-05-08",
+      "dueDate": "2025-06-07",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 297.98
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 112.22
+        },
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 330.17
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "80",
+      "clientId": "16",
+      "date": "2025-04-23",
+      "dueDate": "2025-05-23",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 287.62
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 474.6
+        },
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 123.2
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "81",
+      "clientId": "17",
+      "date": "2025-06-26",
+      "dueDate": "2025-07-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 192.67
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 225.81
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "82",
+      "clientId": "17",
+      "date": "2025-06-30",
+      "dueDate": "2025-07-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 321.69
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "83",
+      "clientId": "17",
+      "date": "2025-05-10",
+      "dueDate": "2025-06-09",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 313.81
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 374.3
+        },
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 145.13
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "84",
+      "clientId": "17",
+      "date": "2025-06-25",
+      "dueDate": "2025-07-25",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 242.94
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "85",
+      "clientId": "17",
+      "date": "2025-05-07",
+      "dueDate": "2025-06-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 465.01
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 479.02
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 430.41
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "86",
+      "clientId": "18",
+      "date": "2025-07-16",
+      "dueDate": "2025-08-15",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 476.17
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 248.3
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 327.7
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "87",
+      "clientId": "18",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 422.34
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "88",
+      "clientId": "18",
+      "date": "2025-04-27",
+      "dueDate": "2025-05-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 368.6
+        },
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 105.59
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 349.14
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "89",
+      "clientId": "18",
+      "date": "2025-07-07",
+      "dueDate": "2025-08-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 490.91
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 337.15
+        },
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 399.52
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "90",
+      "clientId": "18",
+      "date": "2025-05-09",
+      "dueDate": "2025-06-08",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 380.01
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 422.91
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 456.54
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "91",
+      "clientId": "19",
+      "date": "2025-07-19",
+      "dueDate": "2025-08-18",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 202.92
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 446.44
+        },
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 173.34
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "92",
+      "clientId": "19",
+      "date": "2025-07-29",
+      "dueDate": "2025-08-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 251.5
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 419.2
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "93",
+      "clientId": "19",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 289.51
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 260.35
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "94",
+      "clientId": "19",
+      "date": "2025-05-08",
+      "dueDate": "2025-06-07",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 123.78
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 294.25
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "95",
+      "clientId": "19",
+      "date": "2025-07-18",
+      "dueDate": "2025-08-17",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 450.01
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 277.23
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "96",
+      "clientId": "20",
+      "date": "2025-07-19",
+      "dueDate": "2025-08-18",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 471.94
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "97",
+      "clientId": "20",
+      "date": "2025-05-02",
+      "dueDate": "2025-06-01",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 461.93
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "98",
+      "clientId": "20",
+      "date": "2025-06-16",
+      "dueDate": "2025-07-16",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 352.92
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "99",
+      "clientId": "20",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 135.51
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 424.98
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 381.47
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "100",
+      "clientId": "20",
+      "date": "2025-04-23",
+      "dueDate": "2025-05-23",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 440.89
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 150.17
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 131.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "101",
+      "clientId": "21",
+      "date": "2025-07-26",
+      "dueDate": "2025-08-25",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 420.06
+        },
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 407.63
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "102",
+      "clientId": "21",
+      "date": "2025-06-26",
+      "dueDate": "2025-07-26",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 472.01
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "103",
+      "clientId": "21",
+      "date": "2025-05-16",
+      "dueDate": "2025-06-15",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 231.19
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "104",
+      "clientId": "21",
+      "date": "2025-05-08",
+      "dueDate": "2025-06-07",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 122.41
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 416.69
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "105",
+      "clientId": "21",
+      "date": "2025-05-17",
+      "dueDate": "2025-06-16",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 345.74
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 363.75
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "106",
+      "clientId": "22",
+      "date": "2025-05-27",
+      "dueDate": "2025-06-26",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 215.88
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 214.13
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 241.75
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "107",
+      "clientId": "22",
+      "date": "2025-05-24",
+      "dueDate": "2025-06-23",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 496.74
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 493.56
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 284.8
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "108",
+      "clientId": "22",
+      "date": "2025-05-29",
+      "dueDate": "2025-06-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 198.83
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 332.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "109",
+      "clientId": "22",
+      "date": "2025-05-29",
+      "dueDate": "2025-06-28",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 132.32
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "110",
+      "clientId": "22",
+      "date": "2025-05-13",
+      "dueDate": "2025-06-12",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 287.51
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "111",
+      "clientId": "23",
+      "date": "2025-06-08",
+      "dueDate": "2025-07-08",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 181.13
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "112",
+      "clientId": "23",
+      "date": "2025-07-12",
+      "dueDate": "2025-08-11",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 206.6
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 185.91
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "113",
+      "clientId": "23",
+      "date": "2025-04-30",
+      "dueDate": "2025-05-30",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 301.87
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 236.37
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "114",
+      "clientId": "23",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 358.39
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 466.98
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 198.97
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "115",
+      "clientId": "23",
+      "date": "2025-06-30",
+      "dueDate": "2025-07-30",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 118.2
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 398.47
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "116",
+      "clientId": "24",
+      "date": "2025-07-24",
+      "dueDate": "2025-08-23",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 407.85
+        },
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 442.96
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "117",
+      "clientId": "24",
+      "date": "2025-06-16",
+      "dueDate": "2025-07-16",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 477.99
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 499.03
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "118",
+      "clientId": "24",
+      "date": "2025-05-24",
+      "dueDate": "2025-06-23",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 447.74
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 290.91
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "119",
+      "clientId": "24",
+      "date": "2025-06-17",
+      "dueDate": "2025-07-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 394.21
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 375.79
+        },
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 401.61
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "120",
+      "clientId": "24",
+      "date": "2025-07-14",
+      "dueDate": "2025-08-13",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 395.19
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 273.15
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "121",
+      "clientId": "25",
+      "date": "2025-06-27",
+      "dueDate": "2025-07-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 303.87
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "122",
+      "clientId": "25",
+      "date": "2025-06-23",
+      "dueDate": "2025-07-23",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 403.67
+        },
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 129.31
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 441.55
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "123",
+      "clientId": "25",
+      "date": "2025-04-25",
+      "dueDate": "2025-05-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 404.57
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 434.53
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 178.38
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "124",
+      "clientId": "25",
+      "date": "2025-05-25",
+      "dueDate": "2025-06-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 429.37
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 318.48
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 210.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "125",
+      "clientId": "25",
+      "date": "2025-07-09",
+      "dueDate": "2025-08-08",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 448.04
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 210.56
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "126",
+      "clientId": "26",
+      "date": "2025-04-23",
+      "dueDate": "2025-05-23",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 104.92
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 321.32
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 328.02
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "127",
+      "clientId": "26",
+      "date": "2025-06-26",
+      "dueDate": "2025-07-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 422.43
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 443.85
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "128",
+      "clientId": "26",
+      "date": "2025-04-27",
+      "dueDate": "2025-05-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 215.07
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "129",
+      "clientId": "26",
+      "date": "2025-07-14",
+      "dueDate": "2025-08-13",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 353.68
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 488.01
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 421.75
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "130",
+      "clientId": "26",
+      "date": "2025-06-24",
+      "dueDate": "2025-07-24",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 484.33
+        },
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 297.89
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "131",
+      "clientId": "27",
+      "date": "2025-06-30",
+      "dueDate": "2025-07-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 366.14
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 427.12
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "132",
+      "clientId": "27",
+      "date": "2025-07-19",
+      "dueDate": "2025-08-18",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 301.2
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 373.5
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 371.29
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "133",
+      "clientId": "27",
+      "date": "2025-07-13",
+      "dueDate": "2025-08-12",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 470.97
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "134",
+      "clientId": "27",
+      "date": "2025-06-04",
+      "dueDate": "2025-07-04",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 367.57
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "135",
+      "clientId": "27",
+      "date": "2025-05-10",
+      "dueDate": "2025-06-09",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 378.4
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "136",
+      "clientId": "28",
+      "date": "2025-07-21",
+      "dueDate": "2025-08-20",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 239.64
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 401.86
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "137",
+      "clientId": "28",
+      "date": "2025-05-18",
+      "dueDate": "2025-06-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 401.76
+        },
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 221.23
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 472.08
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "138",
+      "clientId": "28",
+      "date": "2025-05-05",
+      "dueDate": "2025-06-04",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 325.39
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "139",
+      "clientId": "28",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 284.88
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 443.32
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 467.33
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "140",
+      "clientId": "28",
+      "date": "2025-06-09",
+      "dueDate": "2025-07-09",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 441.43
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 139.22
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 433.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "141",
+      "clientId": "29",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 477.02
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 120.83
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "142",
+      "clientId": "29",
+      "date": "2025-04-28",
+      "dueDate": "2025-05-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 439.4
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 148.68
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 346.39
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "143",
+      "clientId": "29",
+      "date": "2025-07-06",
+      "dueDate": "2025-08-05",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 245.17
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "144",
+      "clientId": "29",
+      "date": "2025-06-26",
+      "dueDate": "2025-07-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 152.47
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 398.01
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 495.38
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "145",
+      "clientId": "29",
+      "date": "2025-06-15",
+      "dueDate": "2025-07-15",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 110.3
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "146",
+      "clientId": "30",
+      "date": "2025-07-31",
+      "dueDate": "2025-08-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 229.37
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 378.13
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 374.22
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "147",
+      "clientId": "30",
+      "date": "2025-06-14",
+      "dueDate": "2025-07-14",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 485.24
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 381.56
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "148",
+      "clientId": "30",
+      "date": "2025-05-22",
+      "dueDate": "2025-06-21",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 129.09
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 324.73
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 423.71
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "149",
+      "clientId": "30",
+      "date": "2025-05-16",
+      "dueDate": "2025-06-15",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 268.01
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "150",
+      "clientId": "30",
+      "date": "2025-07-29",
+      "dueDate": "2025-08-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 161.82
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 465.61
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "151",
+      "clientId": "31",
+      "date": "2025-07-02",
+      "dueDate": "2025-08-01",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 224.98
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "152",
+      "clientId": "31",
+      "date": "2025-05-26",
+      "dueDate": "2025-06-25",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 227.54
+        },
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 288.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "153",
+      "clientId": "31",
+      "date": "2025-07-02",
+      "dueDate": "2025-08-01",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 313.19
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 350.26
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "154",
+      "clientId": "31",
+      "date": "2025-07-23",
+      "dueDate": "2025-08-22",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 312.07
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 308.45
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "155",
+      "clientId": "31",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 351.35
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 102
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "156",
+      "clientId": "32",
+      "date": "2025-05-20",
+      "dueDate": "2025-06-19",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 441.58
+        },
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 317.44
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "157",
+      "clientId": "32",
+      "date": "2025-05-20",
+      "dueDate": "2025-06-19",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 123.67
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 477.56
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "158",
+      "clientId": "32",
+      "date": "2025-07-17",
+      "dueDate": "2025-08-16",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 192.42
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 260.6
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 349.05
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "159",
+      "clientId": "32",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 292.81
+        },
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 361.99
+        },
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 288.55
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "160",
+      "clientId": "32",
+      "date": "2025-06-17",
+      "dueDate": "2025-07-17",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 218.35
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "161",
+      "clientId": "33",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 119.39
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "162",
+      "clientId": "33",
+      "date": "2025-06-24",
+      "dueDate": "2025-07-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 198.75
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 460.93
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "163",
+      "clientId": "33",
+      "date": "2025-07-25",
+      "dueDate": "2025-08-24",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 492.48
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "164",
+      "clientId": "33",
+      "date": "2025-06-03",
+      "dueDate": "2025-07-03",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 368.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "165",
+      "clientId": "33",
+      "date": "2025-06-06",
+      "dueDate": "2025-07-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 435.44
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "166",
+      "clientId": "34",
+      "date": "2025-05-27",
+      "dueDate": "2025-06-26",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 412.28
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 103.2
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 300.66
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "167",
+      "clientId": "34",
+      "date": "2025-06-15",
+      "dueDate": "2025-07-15",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 222.02
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 276.81
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "168",
+      "clientId": "34",
+      "date": "2025-07-01",
+      "dueDate": "2025-07-31",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 354.52
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 223.48
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "169",
+      "clientId": "34",
+      "date": "2025-06-14",
+      "dueDate": "2025-07-14",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 383.12
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 234.46
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "170",
+      "clientId": "34",
+      "date": "2025-05-23",
+      "dueDate": "2025-06-22",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 401.98
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "171",
+      "clientId": "35",
+      "date": "2025-06-16",
+      "dueDate": "2025-07-16",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 362.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "172",
+      "clientId": "35",
+      "date": "2025-04-28",
+      "dueDate": "2025-05-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 239.52
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 488.64
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 239.25
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "173",
+      "clientId": "35",
+      "date": "2025-06-15",
+      "dueDate": "2025-07-15",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 126.8
+        },
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 267.92
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "174",
+      "clientId": "35",
+      "date": "2025-07-07",
+      "dueDate": "2025-08-06",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 366.23
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 261.85
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "175",
+      "clientId": "35",
+      "date": "2025-07-01",
+      "dueDate": "2025-07-31",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 367.2
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "176",
+      "clientId": "36",
+      "date": "2025-05-25",
+      "dueDate": "2025-06-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 442.37
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "177",
+      "clientId": "36",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 384.49
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 329.32
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "178",
+      "clientId": "36",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 482.65
+        },
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 244.05
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "179",
+      "clientId": "36",
+      "date": "2025-07-15",
+      "dueDate": "2025-08-14",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 297.94
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "180",
+      "clientId": "36",
+      "date": "2025-05-17",
+      "dueDate": "2025-06-16",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 226.3
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "181",
+      "clientId": "37",
+      "date": "2025-04-28",
+      "dueDate": "2025-05-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 425.9
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "182",
+      "clientId": "37",
+      "date": "2025-07-18",
+      "dueDate": "2025-08-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 147.67
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 107.08
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "183",
+      "clientId": "37",
+      "date": "2025-05-14",
+      "dueDate": "2025-06-13",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 388.06
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "184",
+      "clientId": "37",
+      "date": "2025-04-26",
+      "dueDate": "2025-05-26",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 448.38
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "185",
+      "clientId": "37",
+      "date": "2025-07-29",
+      "dueDate": "2025-08-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 137.8
+        },
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 178.84
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "186",
+      "clientId": "38",
+      "date": "2025-04-26",
+      "dueDate": "2025-05-26",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 349.06
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "187",
+      "clientId": "38",
+      "date": "2025-07-11",
+      "dueDate": "2025-08-10",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 419.52
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 346.68
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 114.78
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "188",
+      "clientId": "38",
+      "date": "2025-05-21",
+      "dueDate": "2025-06-20",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 254.17
+        },
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 463.85
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "189",
+      "clientId": "38",
+      "date": "2025-07-29",
+      "dueDate": "2025-08-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 234.83
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 267.2
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "190",
+      "clientId": "38",
+      "date": "2025-06-05",
+      "dueDate": "2025-07-05",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 202.47
+        },
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 350.06
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 332.93
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "191",
+      "clientId": "39",
+      "date": "2025-05-07",
+      "dueDate": "2025-06-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 280.22
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 10,
+          "unitPrice": 379.18
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "192",
+      "clientId": "39",
+      "date": "2025-06-13",
+      "dueDate": "2025-07-13",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 259.5
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "193",
+      "clientId": "39",
+      "date": "2025-07-18",
+      "dueDate": "2025-08-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 111.03
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "194",
+      "clientId": "39",
+      "date": "2025-04-30",
+      "dueDate": "2025-05-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 349.17
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 390.17
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 137.74
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "195",
+      "clientId": "39",
+      "date": "2025-07-22",
+      "dueDate": "2025-08-21",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 146.78
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "196",
+      "clientId": "40",
+      "date": "2025-05-08",
+      "dueDate": "2025-06-07",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 290.43
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "197",
+      "clientId": "40",
+      "date": "2025-05-03",
+      "dueDate": "2025-06-02",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 479.2
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "198",
+      "clientId": "40",
+      "date": "2025-06-22",
+      "dueDate": "2025-07-22",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 486.23
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 299.26
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "199",
+      "clientId": "40",
+      "date": "2025-06-13",
+      "dueDate": "2025-07-13",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 453.85
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "200",
+      "clientId": "40",
+      "date": "2025-05-17",
+      "dueDate": "2025-06-16",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 346.26
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 265.26
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 494.88
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "201",
+      "clientId": "41",
+      "date": "2025-05-28",
+      "dueDate": "2025-06-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 284.5
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "202",
+      "clientId": "41",
+      "date": "2025-06-11",
+      "dueDate": "2025-07-11",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 439.52
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 292.06
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "203",
+      "clientId": "41",
+      "date": "2025-07-06",
+      "dueDate": "2025-08-05",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 479.56
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "204",
+      "clientId": "41",
+      "date": "2025-06-13",
+      "dueDate": "2025-07-13",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 2,
+          "unitPrice": 115.35
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 356.17
+        },
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 352.24
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "205",
+      "clientId": "41",
+      "date": "2025-07-25",
+      "dueDate": "2025-08-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 128.45
+        },
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 454.05
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 189.86
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "206",
+      "clientId": "42",
+      "date": "2025-05-13",
+      "dueDate": "2025-06-12",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 499.43
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 176.21
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 198.71
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "207",
+      "clientId": "42",
+      "date": "2025-07-30",
+      "dueDate": "2025-08-29",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 279.97
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 329.13
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "208",
+      "clientId": "42",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 141.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "209",
+      "clientId": "42",
+      "date": "2025-04-28",
+      "dueDate": "2025-05-28",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 391.35
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 257.83
+        },
+        {
+          "category": "Development",
+          "quantity": 1,
+          "unitPrice": 363.6
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "210",
+      "clientId": "42",
+      "date": "2025-05-12",
+      "dueDate": "2025-06-11",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 363.28
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 429.44
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 344.15
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "211",
+      "clientId": "43",
+      "date": "2025-07-25",
+      "dueDate": "2025-08-24",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 235
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "212",
+      "clientId": "43",
+      "date": "2025-05-28",
+      "dueDate": "2025-06-27",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 3,
+          "unitPrice": 175.94
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 180.25
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "213",
+      "clientId": "43",
+      "date": "2025-06-13",
+      "dueDate": "2025-07-13",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 127.98
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "214",
+      "clientId": "43",
+      "date": "2025-06-09",
+      "dueDate": "2025-07-09",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 142.81
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "215",
+      "clientId": "43",
+      "date": "2025-07-25",
+      "dueDate": "2025-08-24",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 374.35
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 105.47
+        },
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 353.15
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "216",
+      "clientId": "44",
+      "date": "2025-06-02",
+      "dueDate": "2025-07-02",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 273.02
+        },
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 439.59
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "217",
+      "clientId": "44",
+      "date": "2025-07-28",
+      "dueDate": "2025-08-27",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 277.66
+        },
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 135.72
+        },
+        {
+          "category": "Consulting",
+          "quantity": 5,
+          "unitPrice": 344.59
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "218",
+      "clientId": "44",
+      "date": "2025-05-06",
+      "dueDate": "2025-06-05",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 222.5
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "219",
+      "clientId": "44",
+      "date": "2025-05-04",
+      "dueDate": "2025-06-03",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 377.98
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 225.63
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "220",
+      "clientId": "44",
+      "date": "2025-07-24",
+      "dueDate": "2025-08-23",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 3,
+          "unitPrice": 483.53
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 410.54
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 480.73
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "221",
+      "clientId": "45",
+      "date": "2025-05-13",
+      "dueDate": "2025-06-12",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 172.42
+        },
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 219.72
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 9,
+          "unitPrice": 311.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "222",
+      "clientId": "45",
+      "date": "2025-07-17",
+      "dueDate": "2025-08-16",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 381.83
+        },
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 293.48
+        },
+        {
+          "category": "Design",
+          "quantity": 4,
+          "unitPrice": 366.83
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "223",
+      "clientId": "45",
+      "date": "2025-06-27",
+      "dueDate": "2025-07-27",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 428.86
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 149.97
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 388.74
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "224",
+      "clientId": "45",
+      "date": "2025-05-14",
+      "dueDate": "2025-06-13",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 425.22
+        },
+        {
+          "category": "Consulting",
+          "quantity": 10,
+          "unitPrice": 414.27
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 172.7
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "225",
+      "clientId": "45",
+      "date": "2025-06-08",
+      "dueDate": "2025-07-08",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 8,
+          "unitPrice": 427.74
+        },
+        {
+          "category": "Development",
+          "quantity": 6,
+          "unitPrice": 458.38
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "226",
+      "clientId": "46",
+      "date": "2025-07-07",
+      "dueDate": "2025-08-06",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 300.91
+        },
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 493.74
+        },
+        {
+          "category": "Consulting",
+          "quantity": 1,
+          "unitPrice": 138.99
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "227",
+      "clientId": "46",
+      "date": "2025-07-04",
+      "dueDate": "2025-08-03",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 10,
+          "unitPrice": 134.94
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 3,
+          "unitPrice": 366.73
+        },
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 192.11
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "228",
+      "clientId": "46",
+      "date": "2025-06-29",
+      "dueDate": "2025-07-29",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 9,
+          "unitPrice": 460.72
+        },
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 429.02
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "229",
+      "clientId": "46",
+      "date": "2025-07-19",
+      "dueDate": "2025-08-18",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 355.52
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "230",
+      "clientId": "46",
+      "date": "2025-07-15",
+      "dueDate": "2025-08-14",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 122.79
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 4,
+          "unitPrice": 366.43
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "231",
+      "clientId": "47",
+      "date": "2025-05-28",
+      "dueDate": "2025-06-27",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 146.82
+        },
+        {
+          "category": "Development",
+          "quantity": 9,
+          "unitPrice": 174.68
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "232",
+      "clientId": "47",
+      "date": "2025-04-28",
+      "dueDate": "2025-05-28",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 130.24
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "233",
+      "clientId": "47",
+      "date": "2025-04-25",
+      "dueDate": "2025-05-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 259.57
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "234",
+      "clientId": "47",
+      "date": "2025-06-30",
+      "dueDate": "2025-07-30",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 279.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "235",
+      "clientId": "47",
+      "date": "2025-05-25",
+      "dueDate": "2025-06-24",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 415.38
+        },
+        {
+          "category": "Design",
+          "quantity": 1,
+          "unitPrice": 308.84
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "236",
+      "clientId": "48",
+      "date": "2025-06-30",
+      "dueDate": "2025-07-30",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 4,
+          "unitPrice": 267.08
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "237",
+      "clientId": "48",
+      "date": "2025-06-05",
+      "dueDate": "2025-07-05",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 7,
+          "unitPrice": 294.91
+        },
+        {
+          "category": "Design",
+          "quantity": 2,
+          "unitPrice": 105.59
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "238",
+      "clientId": "48",
+      "date": "2025-06-05",
+      "dueDate": "2025-07-05",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 163.81
+        },
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 454.72
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "239",
+      "clientId": "48",
+      "date": "2025-07-17",
+      "dueDate": "2025-08-16",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 7,
+          "unitPrice": 101.51
+        },
+        {
+          "category": "Design",
+          "quantity": 6,
+          "unitPrice": 498.12
+        },
+        {
+          "category": "Consulting",
+          "quantity": 8,
+          "unitPrice": 147.53
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "240",
+      "clientId": "48",
+      "date": "2025-07-09",
+      "dueDate": "2025-08-08",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 2,
+          "unitPrice": 305.48
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "241",
+      "clientId": "49",
+      "date": "2025-07-10",
+      "dueDate": "2025-08-09",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 2,
+          "unitPrice": 321.78
+        },
+        {
+          "category": "Development",
+          "quantity": 3,
+          "unitPrice": 220.33
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 7,
+          "unitPrice": 465.58
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "242",
+      "clientId": "49",
+      "date": "2025-05-15",
+      "dueDate": "2025-06-14",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 1,
+          "unitPrice": 204.73
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "243",
+      "clientId": "49",
+      "date": "2025-07-06",
+      "dueDate": "2025-08-05",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Consulting",
+          "quantity": 6,
+          "unitPrice": 391.49
+        },
+        {
+          "category": "Design",
+          "quantity": 8,
+          "unitPrice": 308.46
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "244",
+      "clientId": "49",
+      "date": "2025-07-21",
+      "dueDate": "2025-08-20",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 8,
+          "unitPrice": 491.74
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "245",
+      "clientId": "49",
+      "date": "2025-07-18",
+      "dueDate": "2025-08-17",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 467.19
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "246",
+      "clientId": "50",
+      "date": "2025-07-24",
+      "dueDate": "2025-08-23",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 318.26
+        },
+        {
+          "category": "Consulting",
+          "quantity": 4,
+          "unitPrice": 305.77
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "247",
+      "clientId": "50",
+      "date": "2025-06-07",
+      "dueDate": "2025-07-07",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 10,
+          "unitPrice": 305.03
+        },
+        {
+          "category": "Maintenance",
+          "quantity": 5,
+          "unitPrice": 243.49
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "248",
+      "clientId": "50",
+      "date": "2025-05-26",
+      "dueDate": "2025-06-25",
+      "status": "Paid",
+      "items": [
+        {
+          "category": "Development",
+          "quantity": 5,
+          "unitPrice": 214.73
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "249",
+      "clientId": "50",
+      "date": "2025-07-15",
+      "dueDate": "2025-08-14",
+      "status": "Overdue",
+      "items": [
+        {
+          "category": "Maintenance",
+          "quantity": 6,
+          "unitPrice": 372.23
+        },
+        {
+          "category": "Consulting",
+          "quantity": 9,
+          "unitPrice": 414.68
+        },
+        {
+          "category": "Design",
+          "quantity": 7,
+          "unitPrice": 125.78
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    },
+    {
+      "id": "250",
+      "clientId": "50",
+      "date": "2025-05-30",
+      "dueDate": "2025-06-29",
+      "status": "Unpaid",
+      "items": [
+        {
+          "category": "Design",
+          "quantity": 5,
+          "unitPrice": 398.28
+        }
+      ],
+      "notes": "Auto-generated invoice."
+    }
+  ]
+}

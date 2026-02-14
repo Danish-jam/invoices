@@ -1,0 +1,24 @@
+ <div class="card border shadow-sm rounded-4 mx-auto bg-light" style="max-width: 600px;">
+      <div class="card-body">
+        <h1 class="text-center mb-4">Client Information</h1>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between">
+            <strong>ID:</strong> <span>{{clientData?.id}}</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <strong>Name:</strong> <span>{{clientData?.name}}</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <strong>Email:</strong> <span>{{clientData?.email}}</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <strong>Phone:</strong><span>{{clientData?.phone}}</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <strong>Address:</strong>
+            <span class="text-end" style="max-width: 250px;">{{clientData?.address}}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
